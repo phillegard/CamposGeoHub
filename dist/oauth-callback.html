@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <body>
+    <script>
+      (function () {
+        var hash = (window.location.hash || '').replace(/^#/, '');
+        var params = new URLSearchParams(hash);
+        var payload = {
+          type: 'geohub-oauth-callback',
+          access_token: params.get('access_token'),
+          expires_in: params.get('expires_in'),
+          username: params.get('username'),
+          error: params.get('error') || params.get('error_description'),
+        };
+        if (window.parent && window.parent !== window) {
+          window.parent.postMessage(payload, window.location.origin);
+        }
+      })();
+    </script>
+  </body>
+</html>
