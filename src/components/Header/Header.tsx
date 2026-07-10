@@ -42,7 +42,7 @@ export function Header() {
           {session.status === 'authenticated' && session.user ? (
             <UserMenu fullName={session.user.fullName} username={session.user.username} />
           ) : (
-            <a href="/portal/home/signin.html" className={styles.navLinkCta}>
+            <a href="/portal/home/index.html" className={styles.navLinkCta}>
               Sign In
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
                 <path d="M3.333 8h9.334M8 3.333L12.667 8 8 12.667" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />

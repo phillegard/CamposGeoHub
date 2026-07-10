@@ -50,6 +50,14 @@
   }
 }
 
+/* Secondary row: full-width featured app card below the main grid */
+.appRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-lg);
+}
+
 .card {
   position: relative;
   display: flex;
@@ -90,6 +98,69 @@
 
 .card:hover .cardIcon {
   color: var(--color-accent);
+}
+
+/* Body wrapper lets cards share icon/title/description/CTA layout */
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+/* Featured full-width card with a thumbnail preview */
+.featuredCard {
+  flex-direction: row;
+  padding: var(--spacing-md);
+  gap: var(--spacing-lg);
+  align-items: stretch;
+}
+
+/* Center the text block against the tall framed thumbnail */
+.featuredCard .cardBody {
+  justify-content: center;
+  padding: var(--spacing-xs) 0;
+}
+
+.featuredCard .cardDescription {
+  flex-grow: 0;
+}
+
+.cardThumb {
+  position: relative;
+  flex-shrink: 0;
+  width: 45%;
+  max-width: 520px;
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color var(--transition-base);
+}
+
+/* Thumbnail border joins the card's gold hover response */
+.card:hover .cardThumb,
+.card:focus-visible .cardThumb {
+  border-color: var(--color-accent);
+}
+
+.cardThumb picture,
+.cardThumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .featuredCard {
+    flex-direction: column;
+  }
+
+  .cardThumb {
+    width: 100%;
+    max-width: none;
+    aspect-ratio: 16 / 9;
+  }
 }
 
 .cardIcon {

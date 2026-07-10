@@ -47,6 +47,14 @@ const DashboardsIcon = () => (
   </svg>
 )
 
+const SurveyIcon = () => (
+  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+    <path d="M9 4H6a2 2 0 00-2 2v13a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-3" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <rect x="9" y="3" width="6" height="3" rx="1" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M8 12l2 2 4-4M8 17h5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+)
+
 const portalLinks = [
   {
     title: 'Gallery',
@@ -80,6 +88,21 @@ const portalLinks = [
   },
 ]
 
+const appLinks = [
+  {
+    title: 'Campos Survey',
+    description: 'Field data collection web app for survey operations and planning.',
+    href: 'https://cepcgis.camposepc.com/apps/campossurvey/',
+    icon: <SurveyIcon />,
+    external: true,
+    thumbnail: {
+      webp: `${import.meta.env.BASE_URL}campos-survey-thumb.webp`,
+      src: `${import.meta.env.BASE_URL}campos-survey-thumb.png`,
+      alt: 'Campos Survey web app showing a U.S. county coverage map',
+    },
+  },
+]
+
 export function PortalCards() {
   return (
     <section className={styles.section}>
@@ -91,6 +114,11 @@ export function PortalCards() {
         </p>
         <div className={styles.grid}>
           {portalLinks.map((link) => (
+            <PortalCard key={link.title} {...link} />
+          ))}
+        </div>
+        <div className={styles.appRow}>
+          {appLinks.map((link) => (
             <PortalCard key={link.title} {...link} />
           ))}
         </div>
