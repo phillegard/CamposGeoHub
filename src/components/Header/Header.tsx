@@ -36,9 +36,6 @@ export function Header() {
           >
             Campos EPC
           </a>
-          <a href="/portal/home/gallery.html" className={styles.navLink}>
-            Gallery
-          </a>
           {session.status === 'authenticated' && session.user ? (
             <UserMenu fullName={session.user.fullName} username={session.user.username} />
           ) : (

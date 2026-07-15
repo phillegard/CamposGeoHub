@@ -105,13 +105,9 @@ const appLinks = [
 
 export function PortalCards() {
   return (
-    <section className={styles.section}>
+    <section id="quick-access" className={styles.section}>
       <div className={styles.container}>
-        <span className="eyebrow">GeoHub · Portal Sections</span>
-        <h2 className={styles.sectionTitle}>Quick Access</h2>
-        <p className={styles.sectionSubtitle}>
-          Navigate to the portal sections you need
-        </p>
+        <span className={`eyebrow ${styles.eyebrow}`}>GeoHub · Portal Sections</span>
         <div className={styles.grid}>
           {portalLinks.map((link) => (
             <PortalCard key={link.title} {...link} />

@@ -1,5 +1,5 @@
 .section {
-  padding: var(--spacing-3xl) var(--spacing-md);
+  padding: var(--spacing-2xl) var(--spacing-md);
   background-color: var(--color-white);
 }
 

@@ -1,11 +1,17 @@
 .section {
-  padding: var(--spacing-3xl) var(--spacing-md);
+  padding: var(--spacing-2xl) var(--spacing-md);
   background-color: var(--color-background);
+  scroll-margin-top: 80px;
 }
 
 .container {
   max-width: var(--max-width);
   margin: 0 auto;
+}
+
+.eyebrow {
+  display: block;
+  text-align: center;
 }
 
 .sectionTitle {
@@ -29,6 +35,7 @@
   display: grid;
   gap: var(--spacing-lg);
   grid-template-columns: 1fr;
+  margin-top: var(--spacing-xl);
 }
 
 @media (min-width: 640px) {

@@ -13,14 +13,11 @@ export function Hero() {
           Access project maps, dashboards, and geospatial content across the organization.
         </p>
         <div className={styles.actions}>
-          <a href="/portal/home/gallery.html" className={styles.primaryButton}>
-            Explore Gallery
+          <a href="#quick-access" className={styles.primaryButton}>
+            Explore
             <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true" focusable="false">
-              <path d="M3.75 9h10.5M9 3.75L14.25 9 9 14.25" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+              <path d="M9 3.75v10.5M3.75 9L9 14.25 14.25 9" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
-          </a>
-          <a href="/portal/home/content.html" className={styles.secondaryButton}>
-            View Content
           </a>
         </div>
       </div>
